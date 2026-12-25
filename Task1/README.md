@@ -2,12 +2,12 @@
 
 | Файл | Содержание |
 |---|---|
-| [entities.md](./entities.md) | 13 ключевых сущностей: описание, атрибуты, связи, источники, критерий включения, проблемы качества |
-| [logical-data-model.md](./logical-data-model.md) | Логическая модель (ERD в Mermaid) и ключевые решения модели |
-| [data-classification.md](./data-classification.md) | Классификация данных по категориям и критичности, средства защиты |
-| [storage-strategy.md](./storage-strategy.md) | Типы хранилищ для групп данных (OLTP, MDM, DWH, Lakehouse, объектное, графовое, поисковое) |
-| [reference-model.md](./reference-model.md) | Маппинг сущностей на сервисные домены BIAN и как это помогает объединению |
-| [diagrams/logical-data-model.drawio](./diagrams/logical-data-model.drawio) | ERD в draw.io |
+| [entities.md](entities.md) | 13 ключевых сущностей: описание, атрибуты, связи, источники, критерий включения, проблемы качества |
+| [logical-data-model.md](logical-data-model.md) | Логическая модель (ERD в Mermaid) и ключевые решения модели |
+| [data-classification.md](data-classification.md) | Классификация данных по категориям и критичности, средства защиты |
+| [storage-strategy.md](storage-strategy.md) | Типы хранилищ для групп данных (OLTP, MDM, DWH, Lakehouse, объектное, графовое, поисковое) |
+| [reference-model.md](reference-model.md) | Маппинг сущностей на сервисные домены BIAN и как это помогает объединению |
+| [diagrams/logical-data-model.drawio](diagrams/logical-data-model.drawio) | ERD в draw.io |
 
 ## Главные выводы
 

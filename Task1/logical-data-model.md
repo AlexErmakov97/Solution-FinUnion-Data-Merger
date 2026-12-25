@@ -1,6 +1,6 @@
 # Логическая модель данных
 
-Схема в draw.io: [`diagrams/logical-data-model.drawio`](./diagrams/logical-data-model.drawio). Ниже та же модель в Mermaid — она отображается прямо на GitHub/GitLab.
+Схема в draw.io: [`diagrams/logical-data-model.drawio`](diagrams/logical-data-model.drawio). Ниже та же модель в Mermaid — она отображается прямо на GitHub/GitLab.
 
 Модель логическая: она показывает сущности объединённого банка, ключевые атрибуты и связи. Физическая реализация в АБС FU и RB отличается. Модель служит **канонической** (общей) моделью, к которой приводятся данные обоих банков в MDM, интеграционном слое и DWH.
 

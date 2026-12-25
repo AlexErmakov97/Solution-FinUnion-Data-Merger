@@ -1,6 +1,6 @@
 # Целевая архитектура данных (To-Be, 12 месяцев)
 
-Диаграмма: [`diagrams/target-data-architecture.drawio`](./diagrams/target-data-architecture.drawio).
+Диаграмма: [`diagrams/target-data-architecture.drawio`](diagrams/target-data-architecture.drawio).
 
 ## Принципы
 

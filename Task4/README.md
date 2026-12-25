@@ -2,12 +2,12 @@
 
 | Файл | Содержание |
 |---|---|
-| [migration-target-state.md](./migration-target-state.md) | Что остаётся, что выводится, какие данные мигрируют, какие потоки переключаются, критерии завершения |
-| [migration-plan.md](./migration-plan.md) | Инкрементальный план из 8 этапов со сроками, результатами и критериями выхода |
-| [cutover-plan.md](./cutover-plan.md) | Cutover домена «Клиентские данные»: подготовка, data freeze, выгрузка, загрузка, сверка, переключение, фолбэк, мониторинг |
-| [migration-risks.md](./migration-risks.md) | 14 рисков миграции с влиянием, вероятностью и митигацией |
-| [tech-roadmap.md](./tech-roadmap.md) | Технологический радар (Adopt / Trial / Assess / Hold) и дорожная карта по периодам |
-| [diagrams/migration-roadmap.drawio](./diagrams/migration-roadmap.drawio) | Диаграмма Ганта этапов и вех |
+| [migration-target-state.md](migration-target-state.md) | Что остаётся, что выводится, какие данные мигрируют, какие потоки переключаются, критерии завершения |
+| [migration-plan.md](migration-plan.md) | Инкрементальный план из 8 этапов со сроками, результатами и критериями выхода |
+| [cutover-plan.md](cutover-plan.md) | Cutover домена «Клиентские данные»: подготовка, data freeze, выгрузка, загрузка, сверка, переключение, фолбэк, мониторинг |
+| [migration-risks.md](migration-risks.md) | 14 рисков миграции с влиянием, вероятностью и митигацией |
+| [tech-roadmap.md](tech-roadmap.md) | Технологический радар (Adopt / Trial / Assess / Hold) и дорожная карта по периодам |
+| [diagrams/migration-roadmap.drawio](diagrams/migration-roadmap.drawio) | Диаграмма Ганта этапов и вех |
 
 ## Ключевые решения
 

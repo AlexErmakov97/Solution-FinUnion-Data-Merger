@@ -2,12 +2,12 @@
 
 | Файл | Содержание |
 |---|---|
-| [master-systems.md](./master-systems.md) | Матрица мастер-систем (As-Is, 3 месяца, 12 месяцев), стиль MDM, роль BIAN в границах владения |
-| [data-ownership.md](./data-ownership.md) | Data Owner, Data Steward, Producer, Consumer, правила изменения и качества по сущностям |
-| [data-flows.md](./data-flows.md) | 18 потоков промежуточного состояния: источник, приёмник, сущности, действия CRUD/E/V/A, режим обмена, обоснование |
-| [data-flow-management.md](./data-flow-management.md) | Управление потоками: формат, частота, SLA, владелец, контроль качества, безопасность, мониторинг |
-| [data-dependencies.md](./data-dependencies.md) | 12 проблемных зависимостей и рисков на уровне данных |
-| [diagrams/dfd-level0-3m.drawio](./diagrams/dfd-level0-3m.drawio) | DFD уровня 0 для промежуточного состояния |
+| [master-systems.md](master-systems.md) | Матрица мастер-систем (As-Is, 3 месяца, 12 месяцев), стиль MDM, роль BIAN в границах владения |
+| [data-ownership.md](data-ownership.md) | Data Owner, Data Steward, Producer, Consumer, правила изменения и качества по сущностям |
+| [data-flows.md](data-flows.md) | 18 потоков промежуточного состояния: источник, приёмник, сущности, действия CRUD/E/V/A, режим обмена, обоснование |
+| [data-flow-management.md](data-flow-management.md) | Управление потоками: формат, частота, SLA, владелец, контроль качества, безопасность, мониторинг |
+| [data-dependencies.md](data-dependencies.md) | 12 проблемных зависимостей и рисков на уровне данных |
+| [diagrams/dfd-level0-3m.drawio](diagrams/dfd-level0-3m.drawio) | DFD уровня 0 для промежуточного состояния |
 
 ## Ключевые решения
 
